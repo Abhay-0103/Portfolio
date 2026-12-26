@@ -1,0 +1,602 @@
+[
+ {
+  "name": "Abhay-0103",
+  "description": "Hi 👋, I'm Abhay Singh . ",
+  "language": null,
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Abhay-0103",
+  "pushed_at": "2026-12-06T14:07:01Z"
+ },
+ {
+  "name": "Job-Portal-Project",
+  "description": "Job Portal is a comprehensive full-stack MERN (MongoDB, Express, React, Node.js) application designed to revolutionize the job search and recruitment process. Built as part of the BTI College Project, this platform seamlessly connects job seekers with employers, offering an intuitive interface and powerful features for modern hiring needs.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 6,
+  "homepage": "https://job-portal-project-pi.vercel.app",
+  "html_url": "https://github.com/Abhay-0103/Job-Portal-Project",
+  "pushed_at": "2026-08-14T06:15:50Z"
+ },
+ {
+  "name": "Portfolio",
+  "description": "The website showcases my work, skills, projects, and professional journey, aiming to create a clean and modern digital presence.",
+  "language": "HTML",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "https://abhaysinghrajput.in",
+  "html_url": "https://github.com/Abhay-0103/Portfolio",
+  "pushed_at": "2026-06-14T13:09:52Z"
+ },
+ {
+  "name": "Web_Voicebot",
+  "description": null,
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": null,
+  "html_url": "https://github.com/Abhay-0103/Web_Voicebot",
+  "pushed_at": "2026-06-09T11:38:45Z"
+ },
+ {
+  "name": "DSA-For-Life",
+  "description": "Final Time Doing DSA and going to Conquer Tech Industry .",
+  "language": "Java",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/DSA-For-Life",
+  "pushed_at": "2026-06-03T08:13:00Z"
+ },
+ {
+  "name": "multilingual-voicebot",
+  "description": "A real-time multi-language AI voice assistant",
+  "language": "Python",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/multilingual-voicebot",
+  "pushed_at": "2026-05-28T16:50:35Z"
+ },
+ {
+  "name": "Quick-AI",
+  "description": "AI-powered SaaS application using the PERN stack and modern technologies. This scalable app features multiple AI utilities—article generation, AI image creation with style customization, intelligent background & object removal, resume analysis, and more—all behind a secure authentication gateway with seamless subscription-based access control.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 1,
+  "homepage": "https://quick-ai-tawny.vercel.app/",
+  "html_url": "https://github.com/Abhay-0103/Quick-AI",
+  "pushed_at": "2026-05-09T16:58:45Z"
+ },
+ {
+  "name": "SuprMentr-Internship",
+  "description": "VTU Internship by SuprMentr , Here are all the Assignment & Task",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/SuprMentr-Internship",
+  "pushed_at": "2026-04-29T16:56:12Z"
+ },
+ {
+  "name": "Fast-Forward",
+  "description": "A Chrome Extension (Manifest V3) that auto-detects VTU lecture progress API traffic and sends accelerated progress updates to complete lectures faster.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Fast-Forward",
+  "pushed_at": "2026-04-27T09:05:07Z"
+ },
+ {
+  "name": "Gen-And-Agentic-AI",
+  "description": "This repository is a collection of small GenAI lessons and demos. Each numbered folder is a self-contained example that focuses on one topic, tool, or workflow.",
+  "language": "Python",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Gen-And-Agentic-AI",
+  "pushed_at": "2026-04-17T17:24:57Z"
+ },
+ {
+  "name": "Docker",
+  "description": null,
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Docker",
+  "pushed_at": "2026-04-17T16:58:17Z"
+ },
+ {
+  "name": "AI-Powered-CLI",
+  "description": "An AI-powered command-line interface inspired by One Piece. Set sail, automate tasks, and conquer the Grand Line of code!",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 2,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/AI-Powered-CLI",
+  "pushed_at": "2026-04-13T07:20:27Z"
+ },
+ {
+  "name": "Learning-Python",
+  "description": "Learning Python for AI",
+  "language": "Python",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Learning-Python",
+  "pushed_at": "2026-04-07T09:00:44Z"
+ },
+ {
+  "name": "End-to-End-Toy-Project",
+  "description": "First ML Project",
+  "language": "Jupyter Notebook",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/End-to-End-Toy-Project",
+  "pushed_at": "2026-03-30T18:06:25Z"
+ },
+ {
+  "name": "Advance-Backend",
+  "description": "This project is an advanced backend application built using Node.js and Express.js. It provides a robust and scalable architecture for building RESTful APIs and handling various backend functionalities.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Advance-Backend",
+  "pushed_at": "2026-03-23T17:27:59Z"
+ },
+ {
+  "name": "skills-introduction-to-github",
+  "description": "My clone repository",
+  "language": null,
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": null,
+  "html_url": "https://github.com/Abhay-0103/skills-introduction-to-github",
+  "pushed_at": "2026-03-04T18:08:49Z"
+ },
+ {
+  "name": "Open-Claw-Bot",
+  "description": "A Agent using Open Claw",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Open-Claw-Bot",
+  "pushed_at": "2026-03-01T19:34:08Z"
+ },
+ {
+  "name": "Demo-Event-And-Food-Booking",
+  "description": "A full-stack event booking website built with React/Next.js frontend and Node.js/Express backend.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Demo-Event-And-Food-Booking",
+  "pushed_at": "2026-02-20T15:39:12Z"
+ },
+ {
+  "name": "WebSockets",
+  "description": "Complete Web-Socket using ping-pong and transfer message with in 10MS",
+  "language": "HTML",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/WebSockets",
+  "pushed_at": "2026-02-14T10:33:29Z"
+ },
+ {
+  "name": "SolScan-DApp",
+  "description": "A React Native app to explore Solana wallets. View SOL balance, token holdings, and recent transactions for any wallet address.",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/SolScan-DApp",
+  "pushed_at": "2026-02-13T10:42:09Z"
+ },
+ {
+  "name": "Complete-TypeScript",
+  "description": "A Complete Repo for TypeScript",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Complete-TypeScript",
+  "pushed_at": "2026-02-11T09:47:13Z"
+ },
+ {
+  "name": "Dev-Events",
+  "description": "A modern, full-stack event management platform built with Next.js 16, designed specifically for developers to discover, explore, and book tech events including hackathons, meetups, and conferences.",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Dev-Events",
+  "pushed_at": "2025-11-23T17:57:24Z"
+ },
+ {
+  "name": "Remote-Interview",
+  "description": "Remote Interview Platform is a comprehensive, production-ready web application designed to facilitate technical interviews remotely. Built with modern web technologies, it provides a seamless experience for both interviewers and candidates with real-time video communication, collaborative code editing, and instant code execution with automated test",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Remote-Interview",
+  "pushed_at": "2025-11-23T16:11:00Z"
+ },
+ {
+  "name": "DSA",
+  "description": "Starting DSA From Scratch in Java",
+  "language": "Java",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/DSA",
+  "pushed_at": "2025-11-20T11:59:02Z"
+ },
+ {
+  "name": "Next.js-16",
+  "description": null,
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Next.js-16",
+  "pushed_at": "2025-11-10T17:15:45Z"
+ },
+ {
+  "name": "Learning-Next.js",
+  "description": "Learning Advance Next.js : File Routing, App Routing ",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Learning-Next.js",
+  "pushed_at": "2025-11-08T05:09:38Z"
+ },
+ {
+  "name": "FSD-CURD-Application",
+  "description": "A full-stack MERN Project where you can post  and manage applicants, while users can browse and look at you post. Features Clerk authentication, REST APIs, and a modern UI built with TailwindCSS and Vite",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "https://job-portal-client-two-sand.vercel.app/",
+  "html_url": "https://github.com/Abhay-0103/FSD-CURD-Application",
+  "pushed_at": "2025-11-04T14:52:56Z"
+ },
+ {
+  "name": "Snippets-Next.js",
+  "description": "A modern, full-stack web application for creating, editing, and managing code snippets. Built with Next.js 15, Prisma, and TypeScript.",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Snippets-Next.js",
+  "pushed_at": "2025-10-17T08:23:13Z"
+ },
+ {
+  "name": "Mern-Auth",
+  "description": "A MERN stack (MongoDB, Express, React, Node.js) based authentication system. Provides user registration, login, and protected routes using JWT. Also demonstrates basic email testing using Mailtrap.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Mern-Auth",
+  "pushed_at": "2025-10-12T10:49:57Z"
+ },
+ {
+  "name": "Yaml",
+  "description": "Complete YAML ",
+  "language": null,
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Yaml",
+  "pushed_at": "2025-10-06T18:11:50Z"
+ },
+ {
+  "name": "Cinema-Seat-Booking",
+  "description": "A responsive React app to visualize a cinema hall layout, select seats by type, and book them with a clear pricing summary.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Cinema-Seat-Booking",
+  "pushed_at": "2025-10-05T13:00:37Z"
+ },
+ {
+  "name": "Acquisitions",
+  "description": "An API project developed using Docker, Warp, Arcjet, with automated CI/CD, and a backend implemented with Node.js, Express.js, Neon Postgres, Drizzle ORM, and Zod—secure, scalable, and production-ready.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Acquisitions",
+  "pushed_at": "2025-10-04T03:01:32Z"
+ },
+ {
+  "name": "Auto-Song-Lyrics-Writer",
+  "description": "Song Lyrics Writer",
+  "language": "Python",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Auto-Song-Lyrics-Writer",
+  "pushed_at": "2025-09-29T19:10:50Z"
+ },
+ {
+  "name": "lyric-karaoke-node",
+  "description": null,
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/lyric-karaoke-node",
+  "pushed_at": "2025-09-29T17:56:49Z"
+ },
+ {
+  "name": "Weather-Web",
+  "description": "Weather Web App",
+  "language": "CSS",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Weather-Web",
+  "pushed_at": "2025-09-29T16:52:35Z"
+ },
+ {
+  "name": "Learning-DevOps",
+  "description": "Learning DevOps : Docker, Kubernetes, CI Pipeline, Github Action",
+  "language": "CSS",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Learning-DevOps",
+  "pushed_at": "2025-09-28T09:14:11Z"
+ },
+ {
+  "name": "Code-Editor-With-AI",
+  "description": "Code Editor with AI is a modern, browser-based editor that pairs the Monaco engine (the core of VS Code) with an AI assistant for instant, context-aware help. Write and refine code across multiple languages, then use AI to explain snippets, spot bugs, propose improvements, and generate examples—all without leaving the editor. ",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Code-Editor-With-AI",
+  "pushed_at": "2025-09-13T12:24:35Z"
+ },
+ {
+  "name": "AI-Code-Reviewer",
+  "description": "An AI-powered tool that reviews code across different programming languages, giving feedback, suggestions, and best practices to improve quality, performance, and maintainability.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/AI-Code-Reviewer",
+  "pushed_at": "2025-08-27T19:52:10Z"
+ },
+ {
+  "name": "AI-Personal-Assistant-Next-JS",
+  "description": "This is an AI-powered web application built with Next.js that integrates the Google Gemini API to provide real-time AI-generated responses.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/AI-Personal-Assistant-Next-JS",
+  "pushed_at": "2025-08-26T19:50:13Z"
+ },
+ {
+  "name": "Homecheff_Marketplace",
+  "description": "Homecheff_Marketplace is a React application which lead to find cheff nearby you ",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Homecheff_Marketplace",
+  "pushed_at": "2025-08-26T17:32:38Z"
+ },
+ {
+  "name": "AI-ChatBot-With-Agents",
+  "description": "AI-Chat-Application-With-Agents is a React-Node AI chat app using autonomous agents for intelligent multi-agent conversations.",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/AI-ChatBot-With-Agents",
+  "pushed_at": "2025-08-17T07:27:40Z"
+ },
+ {
+  "name": "AI-Agent",
+  "description": "A Python-based AI agent that reads a list of tasks from a file, sends them to Google Gemini for intelligent categorization, and outputs them as High, Medium, or Low priority.",
+  "language": "Python",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/AI-Agent",
+  "pushed_at": "2025-08-15T19:37:15Z"
+ },
+ {
+  "name": "AI-Resume-Analyzer",
+  "description": "AI-Resume-Analyzer is a modern web application that helps users upload and analyze resumes using AI-powered scoring and visualizations. Built with React, TypeScript, and Vite, it provides an intuitive interface and modular components to make resume analysis seamless and user-friendly.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "https://ai-resume-analyzer-ebon.vercel.app",
+  "html_url": "https://github.com/Abhay-0103/AI-Resume-Analyzer",
+  "pushed_at": "2025-08-12T02:53:47Z"
+ },
+ {
+  "name": "CODTECH-INTERN",
+  "description": "Intership",
+  "language": "Java",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/CODTECH-INTERN",
+  "pushed_at": "2025-07-21T12:23:11Z"
+ },
+ {
+  "name": "Freelance-Project",
+  "description": "A modern full‑stack web application built to simplify project management and collaboration for owner and clients. Featuring task tracking, real‑time updates, intuitive dashboards, and a responsive UI, it helps manage projects efficiently from start to finish.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Freelance-Project",
+  "pushed_at": "2025-07-21T12:17:31Z"
+ },
+ {
+  "name": "Summarizer-Extension",
+  "description": "A Chrome extension that summarizes the content of any article or webpage using AI! This tool helps users quickly understand lengthy content without reading the entire page.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Summarizer-Extension",
+  "pushed_at": "2025-06-11T14:48:36Z"
+ },
+ {
+  "name": "Heart-animation",
+  "description": "A simple and elegant heart animation built with HTML, CSS, and JavaScript. Perfect for learning basic web animation or adding a charming visual to your web projects.",
+  "language": "CSS",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Heart-animation",
+  "pushed_at": "2025-05-30T19:21:25Z"
+ },
+ {
+  "name": "DBank-Decentralised",
+  "description": "Welcome to your new dbank project and to the internet computer development community. By default, creating a new project adds this README and some template files to your project directory. You can edit these template files to customize your project and to include your own code to speed up the development cycle.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/DBank-Decentralised",
+  "pushed_at": "2025-05-30T19:15:06Z"
+ },
+ {
+  "name": "Gen-Ai",
+  "description": "Lab Internals || External",
+  "language": null,
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Gen-Ai",
+  "pushed_at": "2025-05-25T05:34:25Z"
+ },
+ {
+  "name": "Helmet-And-Object-Detection",
+  "description": "This project implements a helmet and object detection system using the YOLOv8 model. It leverages Python and PyTorch to detect helmets in images and videos, aiming to enhance safety compliance monitoring in various environments such as construction sites and traffic surveillance.",
+  "language": "Python",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Helmet-And-Object-Detection",
+  "pushed_at": "2025-05-23T14:23:14Z"
+ },
+ {
+  "name": "Reptile-Interactive-Cursor",
+  "description": "A lightweight and visually engaging cursor effect that adds a reptile-like trail to your mouse movements. Built using HTML and JavaScript, this project enhances user interaction with a dynamic and fun cursor animation.",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Reptile-Interactive-Cursor",
+  "pushed_at": "2025-05-23T14:21:09Z"
+ },
+ {
+  "name": "Hackthon",
+  "description": null,
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": null,
+  "html_url": "https://github.com/Abhay-0103/Hackthon",
+  "pushed_at": "2025-05-11T05:52:16Z"
+ },
+ {
+  "name": "AI-Travel-Buddy",
+  "description": "AI Travel Planner is a modern web application that generates personalized travel itineraries using artificial intelligence. By leveraging Google's Gemini 1.5 Flash API, the application creates detailed day-by-day travel plans tailored to the user's preferences, complete with flight options powered by SerpAPI.",
+  "language": "TypeScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/AI-Travel-Buddy",
+  "pushed_at": "2025-04-22T20:39:30Z"
+ },
+ {
+  "name": "COGNIFYZ-INTERN",
+  "description": "Internship ",
+  "language": "HTML",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/COGNIFYZ-INTERN",
+  "pushed_at": "2025-02-21T16:03:44Z"
+ },
+ {
+  "name": "Blog-Application",
+  "description": "A Blog Application Using React , Node.js and Express.js",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Blog-Application",
+  "pushed_at": "2025-02-08T09:52:06Z"
+ },
+ {
+  "name": "Mini-Project",
+  "description": "BTI Mini Project",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Mini-Project",
+  "pushed_at": "2024-12-12T17:50:19Z"
+ },
+ {
+  "name": "Drum-Kit",
+  "description": "A simple Drum kit , which is responsive with both keyboard and the mouse ",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Drum-Kit",
+  "pushed_at": "2024-11-23T09:22:44Z"
+ },
+ {
+  "name": "Dice-Game",
+  "description": "A two dice which will display a random number between 1-6 ,each time we refresh also display the winner between two member ",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Dice-Game",
+  "pushed_at": "2024-11-22T09:53:04Z"
+ },
+ {
+  "name": "JavaScript",
+  "description": "A Code Repo For JavaScript",
+  "language": "JavaScript",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/JavaScript",
+  "pushed_at": "2024-11-21T15:01:56Z"
+ },
+ {
+  "name": "Java-DSA",
+  "description": "A Code Repo For Java with DSA ",
+  "language": "Java",
+  "fork": false,
+  "stargazers_count": 0,
+  "homepage": "",
+  "html_url": "https://github.com/Abhay-0103/Java-DSA",
+  "pushed_at": "2024-11-01T18:07:57Z"
+ }
+]
