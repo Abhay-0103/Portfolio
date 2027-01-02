@@ -3,14 +3,16 @@ export const profile = {
   role: 'Full-stack and AI developer',
   location: 'Bangalore, India',
   email: 'abhayyy0103@gmail.com',
-  resume: 'https://drive.google.com/file/d/12dpb99kXq3ftL3hxisOMoSn1_x6e7_j0/view?usp=drive_link',
+  resume: 'https://drive.google.com/file/d/1RDjDp8nNChenlZG1DfF1HOM3P-f3sH_X/view?usp=drive_link',
   github: 'https://github.com/Abhay-0103',
+  gitlab: 'https://gitlab.com/Abhay-0103',
   linkedin: 'https://www.linkedin.com/in/abhay-singh-16a492329/',
   formspree: 'https://formspree.io/f/xovloyjr',
 };
 
 export const socials = [
   { label: 'GitHub', href: profile.github },
+  { label: 'GitLab', href: profile.gitlab },
   { label: 'LinkedIn', href: profile.linkedin },
   { label: 'LeetCode', href: 'https://leetcode.com/u/Abhayyy_0103/' },
   { label: 'Codeforces', href: 'https://codeforces.com/profile/Abhay_0103' },

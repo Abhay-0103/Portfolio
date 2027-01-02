@@ -7,7 +7,7 @@ import { profile } from '@/lib/data';
 export const metadata: Metadata = { title: 'Contact', description: 'Email Abhay Singh or send a message about projects and roles.' };
 
 export default function Contact() {
-  const links = [['LinkedIn', profile.linkedin, 'abhay-singh-16a492329'], ['GitHub', profile.github, 'Abhay-0103']];
+  const links = [['LinkedIn', profile.linkedin, 'abhay-singh-16a492329'], ['GitHub', profile.github, 'Abhay-0103'], ['GitLab', profile.gitlab, 'Abhay-0103']];
   return (
     <>
       <PageHead title="Get in touch" lead="Write to me about a project, a role or anything technical." />
